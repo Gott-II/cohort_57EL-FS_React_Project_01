@@ -1,7 +1,7 @@
-interface Props {  // Define the Props interface
+interface Props {
+  // Define the Props interface
   name: string;
 }
-
 
 function Goodbye({ name }: Props) {
   // const name = "User"; // Example variable, can be used if needed

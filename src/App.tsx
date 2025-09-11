@@ -5,7 +5,6 @@ import AgeInfo from './assets/components/AgeInfo/AgeInfo';
 import DogCard from './assets/components/DogCard/DogCard';
 import ProfileCard from './assets/components/ProfileCard/ProfileCard.tsx';
 
-
 function App() {
   return (
     <>
@@ -15,11 +14,17 @@ function App() {
       <Greeting />
       <DogCard />
 
-      <Goodbye name={"User"} />
-      <Goodbye name={"User2"}/>
+      <Goodbye name={'User'} />
+      <Goodbye name={'User2'} />
 
-      <AgeInfo age={25} name={"Alex"}/>
-      <ProfileCard avatar={"https://cdn.iconscout.com/icon/free/png-512/avatar-375-456327.png"} name="Joni" description="BlaBla" />
+      <AgeInfo age={25} name={'Alex'} />
+      <ProfileCard
+        avatar={
+          'https://cdn.iconscout.com/icon/free/png-512/avatar-375-456327.png'
+        }
+        name="Joni"
+        description="USER_DESCRIPTION..."
+      />
     </>
   );
 }
