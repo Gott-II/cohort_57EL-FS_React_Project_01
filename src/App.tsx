@@ -4,12 +4,15 @@ import Goodbye from './assets/components/Goodbye/Goodbye';
 import AgeInfo from './assets/components/AgeInfo/AgeInfo';
 import DogCard from './assets/components/DogCard/DogCard';
 import ProfileCard from './assets/components/ProfileCard/ProfileCard.tsx';
+import Counter from './assets/components/Counter/Counter.tsx';
+import PersonalGreeting from './assets/components/PersonalGreeting/PersonalGreeting.tsx';
 
 function App() {
   return (
     <>
       <p>Hello, React!</p>
-      <Greeting />
+      <PersonalGreeting />
+      <Counter />
       <Greeting />
       <Greeting />
       <DogCard />

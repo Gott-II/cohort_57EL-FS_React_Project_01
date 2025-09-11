@@ -1,0 +1,21 @@
+.conteiner {
+  display: flex;
+  width: 700px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: #140b3a;
+  border-radius: 8px;
+  color: aqua;
+  box-shadow: 0 2px 8px rgba(128, 105, 105, 0.1);
+}
+.container input::placeholder,
+.container textarea::placeholder {
+  color: rgb(28, 68, 68);
+  background-color: aquamarine; /* Note: This won't affect placeholder background */
+  border-radius: 4px;            /* Also won't apply to placeholder text */
+  padding: 0.5rem;               /* Not applicable to placeholder */
+  margin-bottom: 1rem;          /* Not applicable to placeholder */
+}
+

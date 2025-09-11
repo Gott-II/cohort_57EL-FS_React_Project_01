@@ -1,5 +1,6 @@
 import React from 'react';
-// frc
+import style from './ProfileCard.module.css';
+
 interface ProfileCardProps {
   avatar: string;
   name: string;
@@ -8,8 +9,8 @@ interface ProfileCardProps {
 
 const ProfileCard: React.FC<ProfileCardProps> = ({ avatar, name, description }) => {
   return (
-    <div className="profile-card">
-      <img src={avatar} alt={"User avatar" + name} />
+    <div className={style.container}>
+      <img src={avatar} alt={"Benutzerbild von " + name} />
       <h2>{name}</h2>
       <p>{description}</p>
     </div>
@@ -17,3 +18,4 @@ const ProfileCard: React.FC<ProfileCardProps> = ({ avatar, name, description }) 
 };
 
 export default ProfileCard;
+
