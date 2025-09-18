@@ -1,8 +1,10 @@
 import AgeInfo from "./assets/components/AgeInfo/AgeInfo";
 import Counter from "./assets/components/Counter/Counter";
+import Demo from "./assets/components/Demo/Demo";
 import DogCard from "./assets/components/DogCard/DogCard";
 import Goodbye from "./assets/components/Goodbye/Goodbye";
 import Greeting from "./assets/components/Greeting/Greeting";
+import Nationality from "./assets/components/Nationality/Nationality";
 import PersonalGreeting from "./assets/components/PersonalGreeting/PersonalGreeting";
 import ProfileCard from "./assets/components/ProfileCard/ProfileCard";
 import SpaceMissionForm from "./assets/components/SpaceMissionForm/SpaceMissionForm";
@@ -21,6 +23,8 @@ function App() {
 
       <section>
         <Greeting />
+        <Demo />
+        <Nationality />
         <Greeting />
         <DogCard />
       </section>
